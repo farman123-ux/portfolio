@@ -100,12 +100,59 @@ window.addEventListener("scroll", () => {
     });
 });
 
-const form = document.querySelector(".form");
 
-form.addEventListener("submit", function(e) {
 
-    // e.preventDefault();
-    alert("Message sent successfully ");
-    form.reset();   
+const form = document.getElementById("form");
 
+form.addEventListener("submit", (event) => {
+    event.preventDefault();
+
+    document.querySelectorAll(".error").forEach(error => error.remove());
+
+    const nameInput = document.querySelector('input[name="name"]');
+    const emailInput = document.querySelector('input[name="email"]');
+    const subjectInput = document.querySelector('input[name="subject"]');
+    const messageInput = document.querySelector('.message');
+
+    let isValid = true;
+
+    function showError(input, message) {
+        const error = document.createElement("p");
+        error.className = "error";
+        error.textContent = message;
+        error.style.color = "white";
+        error.style.margin = "5px 5px";
+        error.style.borderBottom = "1px solid white"
+        error.style.width = "150px"
+        input.insertAdjacentElement("afterend", error);
+        isValid = false;
+    }
+
+    if (nameInput.value.trim() === "") {
+        showError(nameInput, "Name is required");
+    }
+
+    if (emailInput.value.trim() === "@") {
+        showError(emailInput, "Email is required");
+    } else if (!emailInput.value.includes("@")) {
+        showError(emailInput, "Please enter a valid email address");
+    }
+
+    if (subjectInput.value.trim() === "") {
+        showError(subjectInput, "Subject is required");
+    }
+
+    if (messageInput.value.trim() === "") {
+        showError(messageInput, "Message is required");
+    }
+
+    if (isValid) {
+    console.log("Name:", nameInput.value);
+    console.log("Email:", emailInput.value);
+    console.log("Subject:", subjectInput.value);
+    console.log("Message:", messageInput.value);
+
+    alert("Form submitted successfully!");
+    form.reset();
+}
 });
