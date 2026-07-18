@@ -54,7 +54,8 @@ window.addEventListener("scroll", () => {
             if (i === 0) bar.style.backgroundColor = "#e34c26";
             if (i === 1) bar.style.backgroundColor = "#264de4";
             if (i === 2) bar.style.backgroundColor = "#f7df1e";
-            if (i === 3) bar.style.backgroundColor = "#38bdf8";
+            if (i === 3) bar.style.backgroundColor = "rgb(153, 234, 153)";
+            if(i === 4) bar.style.backgroundColor = "#38bdf8"
         });
     } else {
         skillSection.classList.remove("show-card");
