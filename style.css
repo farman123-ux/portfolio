@@ -1500,7 +1500,7 @@ form {
         justify-content: center;
         padding: 10px;
         display: flex;
-        /* width: 200px; */
+       
     }
 
     .button-a button {
@@ -1522,7 +1522,7 @@ form {
     }
 
     .main-a {
-        padding: 24px 16px;
+        padding: 20px 16px;
     }
 
     .main-one h1 {
@@ -1552,7 +1552,7 @@ form {
     .main-a {
         flex-direction: column;
         text-align: center;
-        padding: 20px;
+        padding: 10px;
     }
 
     .main-one h1 {
@@ -1570,7 +1570,7 @@ form {
     #image-1 {
         width: 200px;
         height: 200px;
-        margin-top: 19px;
+        margin-top: 15px;
     }
 
     .paragrap,
