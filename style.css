@@ -19,6 +19,7 @@
     padding: 0 30px;
     z-index: 1000;
 }
+
 .one-part {
     font-size: 25px;
 }
@@ -462,7 +463,7 @@
 
 #spana {
     font-size: 40px;
-    
+
     box-shadow: 0 0 10px white;
     border-radius: 10px;
 }
@@ -790,7 +791,7 @@
     font-size: 12px;
     display: flex;
     cursor: pointer;
-    
+
 }
 
 .project-bottom {
@@ -894,7 +895,8 @@
     top: 10px;
     object-fit: cover;
 }
-.icon-e{
+
+.icon-e {
     width: 55px;
     height: 50px;
     border-radius: 20px;
@@ -1498,11 +1500,11 @@ form {
         justify-content: center;
         padding: 10px;
         display: flex;
-       
+
     }
 
     .button-a button {
-        flex: 1 ;
+        flex: 1;
         display: flex;
         justify-content: center;
         width: 200px;
@@ -1589,11 +1591,15 @@ form {
         max-width: 100%;
     }
 
-    .tool-use,
     .contact-left,
     .input {
         flex-direction: column;
         align-items: stretch;
+    }
+
+    .tool-use {
+        display: flex;
+        flex-wrap: wrap;
     }
 
     .button-a {
@@ -1603,16 +1609,8 @@ form {
     }
 
     .button-a button {
-        flex: 1 ;
+        flex: 1;
         min-height: 30px;
-    }
-
-    .tool-a,
-    .tool-b,
-    .tool-c,
-    .tool-d {
-        width: 100%;
-        max-width: 280px;
     }
 
     .img-box {
