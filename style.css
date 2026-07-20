@@ -1552,7 +1552,7 @@ form {
     .main-a {
         flex-direction: column;
         text-align: center;
-        padding: 18px;
+        padding: 20px;
     }
 
     .main-one h1 {
@@ -1570,6 +1570,7 @@ form {
     #image-1 {
         width: 200px;
         height: 200px;
+        margin-top: 19px;
     }
 
     .paragrap,
